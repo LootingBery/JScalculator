@@ -15,11 +15,20 @@
     <div class="calculator">
       <input type="text" id="display" class="display" disabled />
       <div class="buttons">
+        <button class="button operator" onclick="appendOperation('^')">
+          ^
+        </button>
+        <button class="button operator" onclick="appendNumber('!')">!</button>
+        <button class="button symbol" onclick="appendSymbol('(')">(</button>
+
+        <button class="button symbol" onclick="appendSymbol(')')">)</button>
         <button class="button operator" onclick="appendOperation('+')">
           +
         </button>
+
         <button class="button" onclick="appendNumber('7')">7</button>
         <button class="button" onclick="appendNumber('8')">8</button>
+
         <button class="button" onclick="appendNumber('9')">9</button>
 
         <button class="button operator" onclick="appendOperation('-')">
@@ -41,7 +50,7 @@
         </button>
         <button class="button clear" onclick="clearDisplay()">C</button>
         <button class="button" onclick="appendNumber('0')">0</button>
-        <button class="backspace" onclick="backspace('↩')">↩</button>
+        <button class="backspace" onclick="backspace()">↩</button>
       </div>
       <div class="equal">
         <br />

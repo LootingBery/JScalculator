@@ -48,15 +48,31 @@ function calculate() {
     case "*":
       result = prev * current;
       break;
+    case "^":
+      result = Math.pow(prev, current);
+      break;
+    case "!":
+      let factorial = 1;
+      for (let i = 1; i <= prev; i++) {
+        factorial *= i;
+      }
+      result = factorial;
+      break;
     case "/":
       if (current === 0) {
         alert("Du kan ikke dividere med nul! \nTilbage på skolebænken.");
+        clearDisplay();
         return;
       }
       result = prev / current;
       break;
     default:
-      return;
+      let defaultFactorial = 1;
+      for (let i = 1; i <= prev; i++) {
+        defaultFactorial *= i;
+      }
+      result = defaultFactorial;
+      break;
   }
 
   currentInput = result.toString();
@@ -70,6 +86,10 @@ function recordKey(event) {
   if (event.key === "Backspace") {
     backspace();
   }
+}
+
+function noMoreInput() {
+  lastWasCalculate = true;
 }
 
 function backspace() {
