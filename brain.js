@@ -67,12 +67,6 @@ function calculate() {
       result = prev / current;
       break;
     default:
-      let defaultFactorial = 1;
-      for (let i = 1; i <= prev; i++) {
-        defaultFactorial *= i;
-      }
-      result = defaultFactorial;
-      break;
   }
 
   currentInput = result.toString();
@@ -86,10 +80,6 @@ function recordKey(event) {
   if (event.key === "Backspace") {
     backspace();
   }
-}
-
-function noMoreInput() {
-  lastWasCalculate = true;
 }
 
 function backspace() {
