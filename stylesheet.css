@@ -67,6 +67,7 @@ body {
 }
 .button.clear {
   background-color: #ff5722;
+  grid-column: span 2;
 }
 .button.clear:hover {
   background-color: #e64a19;
@@ -82,7 +83,7 @@ body {
     0 0 82px #fff, 0 0 92px #fff, 0 0 102px #fff, 0 0 151px #fff;
 }
 .equalClick:active {
-  transform: scale(0.99);
+  transform: scale(1);
 }
 .button.operator {
   background-color: #ff9800;
@@ -95,6 +96,9 @@ body {
 }
 .button.symbol:hover {
   background-color: #caa800;
+}
+#factorial {
+  background-color: #ff00007c;
 }
 .overskrift {
   height: 110px;
@@ -127,4 +131,37 @@ body {
 }
 .backspace:active {
   transform: scale(0.95);
+}
+.history {
+  width: 300px;
+  height: 540px;
+  background-color: #837575;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 20px;
+  margin-top: 120px;
+  color: white;
+}
+.historyTitle {
+  text-align: center;
+  margin-top: -28px;
+  margin-bottom: 10px;
+}
+.historyList {
+  width: 99%;
+  height: 90%;
+  align-items: center;
+  background-color: #5c5353;
+  border-radius: 8px;
+  overflow-y: auto;
+  background-image: none;
+  overflow-x: hidden;
+  user-select: none;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow-y: auto;
+  align-items: flex-start;
+  padding-left: 0;
+  list-style-position: inside;
 }

@@ -2,7 +2,9 @@
   <head>
     <link rel="stylesheet" href="stylesheet.css" />
     <script src="brain.js"></script>
+    <script src="storage.js"></script>
     <title>Fancy Calculator</title>
+    <link rel="icon" type="image/x-icon" href="calclogo.jpg" />
   </head>
 
   <body>
@@ -18,12 +20,17 @@
         <button class="button operator" onclick="appendOperation('^')">
           ^
         </button>
-        <button class="button operator" onclick="appendOperation('!')">
+        <button
+          class="button operator"
+          id="factorial"
+          onclick="appendOperation('!')"
+        >
           !
         </button>
-        <button class="button symbol" onclick="appendSymbol('(')">(</button>
+        <button class="button clear" id="clear" onclick="clearDisplay()">
+          C
+        </button>
 
-        <button class="button symbol" onclick="appendSymbol(')')">)</button>
         <button class="button operator" onclick="appendOperation('+')">
           +
         </button>
@@ -50,14 +57,20 @@
         <button class="button operator" onclick="appendOperation('/')">
           /
         </button>
-        <button class="button clear" onclick="clearDisplay()">C</button>
+        <button class="button" onclick="appendNumber('.')">.</button>
         <button class="button" onclick="appendNumber('0')">0</button>
         <button class="backspace" onclick="backspace()">↩</button>
       </div>
       <div class="equal">
         <br />
-        <button class="equalClick" onclick="calculate()">=</button>
+        <button class="equalClick" onclick="calculate(true)">=</button>
       </div>
+    </div>
+    <div class="history">
+      <div class="historyTitle">
+        <h1>Calculation History</h1>
+      </div>
+      <ul class="historyList" id="historyList"></ul>
     </div>
   </body>
 </html>
